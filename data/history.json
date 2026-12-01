@@ -848,7 +848,240 @@
           "blanks": 63
         }
       }
+    },
+    {
+      "date": "2026-12-01",
+      "user": "MAXXTANG",
+      "repo_count": 25,
+      "total_lines": 285279,
+      "total_code": 234595,
+      "total_comments": 34112,
+      "total_blanks": 16572,
+      "by_language": {
+        "Arduino C++": {
+          "code": 10911,
+          "comments": 1519,
+          "blanks": 1143
+        },
+        "C++": {
+          "code": 115359,
+          "comments": 6407,
+          "blanks": 4378
+        },
+        "C++ Header": {
+          "code": 327,
+          "comments": 8,
+          "blanks": 13
+        },
+        "JSON": {
+          "code": 13749,
+          "comments": 0,
+          "blanks": 0
+        },
+        "Markdown": {
+          "code": 0,
+          "comments": 7491,
+          "blanks": 3115
+        },
+        "Shell": {
+          "code": 479,
+          "comments": 93,
+          "blanks": 43
+        },
+        "HTML": {
+          "code": 1198,
+          "comments": 28,
+          "blanks": 89
+        },
+        "Plain Text": {
+          "code": 0,
+          "comments": 2783,
+          "blanks": 550
+        },
+        "C Header": {
+          "code": 70988,
+          "comments": 11526,
+          "blanks": 4400
+        },
+        "CSS": {
+          "code": 27,
+          "comments": 1,
+          "blanks": 3
+        },
+        "INI": {
+          "code": 159,
+          "comments": 5,
+          "blanks": 20
+        },
+        "JavaScript": {
+          "code": 8510,
+          "comments": 2328,
+          "blanks": 998
+        },
+        "Makefile": {
+          "code": 73,
+          "comments": 12,
+          "blanks": 18
+        },
+        "Python": {
+          "code": 5446,
+          "comments": 102,
+          "blanks": 601
+        },
+        "SVG": {
+          "code": 206,
+          "comments": 16,
+          "blanks": 14
+        },
+        "C": {
+          "code": 6021,
+          "comments": 1475,
+          "blanks": 898
+        },
+        "CMake": {
+          "code": 82,
+          "comments": 2,
+          "blanks": 2
+        },
+        "Swift": {
+          "code": 1052,
+          "comments": 307,
+          "blanks": 284
+        },
+        "TOML": {
+          "code": 8,
+          "comments": 9,
+          "blanks": 3
+        }
+      },
+      "by_repo": {
+        "PrintSound-Monitor-Public": {
+          "code": 841,
+          "comments": 66,
+          "blanks": 52
+        },
+        "yilan-civil-defense": {
+          "code": 79,
+          "comments": 30,
+          "blanks": 13
+        },
+        "TamaPoke-CYD": {
+          "code": 47733,
+          "comments": 3780,
+          "blanks": 1914
+        },
+        "TamaPoke-Pikachu": {
+          "code": 39183,
+          "comments": 1561,
+          "blanks": 1130
+        },
+        "TamaPoke-Pikachu-Public": {
+          "code": 34618,
+          "comments": 1204,
+          "blanks": 843
+        },
+        "ruview-xiao": {
+          "code": 443,
+          "comments": 222,
+          "blanks": 104
+        },
+        "Heltec-Wireless-Paper-Weather": {
+          "code": 6713,
+          "comments": 1286,
+          "blanks": 719
+        },
+        "tra-station-board": {
+          "code": 16562,
+          "comments": 1541,
+          "blanks": 633
+        },
+        "cyd-photo-frame": {
+          "code": 1157,
+          "comments": 153,
+          "blanks": 131
+        },
+        "Heltec-V3-Weather": {
+          "code": 2428,
+          "comments": 462,
+          "blanks": 171
+        },
+        "si4732-zh-tw": {
+          "code": 61056,
+          "comments": 18110,
+          "blanks": 7565
+        },
+        "maxxtang-loc": {
+          "code": 1004,
+          "comments": 80,
+          "blanks": 36
+        },
+        "epaper-badge-waveshare-154g": {
+          "code": 14286,
+          "comments": 2892,
+          "blanks": 1417
+        },
+        "OpenFault-Lab": {
+          "code": 1290,
+          "comments": 450,
+          "blanks": 263
+        },
+        "claude-stick-buddy": {
+          "code": 2371,
+          "comments": 341,
+          "blanks": 246
+        },
+        "heltec-wireless-paper-meshtastic-map": {
+          "code": 1293,
+          "comments": 518,
+          "blanks": 415
+        },
+        "wealth-dashboard-appsscript-template": {
+          "code": 166,
+          "comments": 112,
+          "blanks": 58
+        },
+        "CardPuter-ADV-Doom": {
+          "code": 0,
+          "comments": 59,
+          "blanks": 31
+        },
+        "github-loc-counter": {
+          "code": 484,
+          "comments": 218,
+          "blanks": 101
+        },
+        "route-11-after-the-sea": {
+          "code": 200,
+          "comments": 56,
+          "blanks": 43
+        },
+        "EasyCam-esp32-diy": {
+          "code": 1242,
+          "comments": 392,
+          "blanks": 243
+        },
+        "ESP32S3_PrintServer": {
+          "code": 1192,
+          "comments": 452,
+          "blanks": 330
+        },
+        "han-audio-extractor": {
+          "code": 68,
+          "comments": 19,
+          "blanks": 22
+        },
+        "WavLink": {
+          "code": 102,
+          "comments": 50,
+          "blanks": 29
+        },
+        "color-palette-tool": {
+          "code": 84,
+          "comments": 58,
+          "blanks": 63
+        }
+      }
     }
   ],
-  "updated_at": "2026-11-01T10:15:53Z"
+  "updated_at": "2026-12-01T20:42:30Z"
 }
